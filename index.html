@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Befolkningen og Forsvaret</title>
+<style>
+  :root {
+    --dark: #191b21;
+    --text: #191b21;
+    --muted: #5a5d66;
+    --bg: #ffffff;
+    --surface: #f7f7f6;
+    --accent: #c8102e;
+    --blue: #1a365d;
+    --border: #e4e4e2;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Cera Pro", "Segoe UI", system-ui, -apple-system, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.55;
+    font-size: 17px;
+  }
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 1.2rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .crest {
+    width: 36px;
+    height: 36px;
+    background: var(--accent);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+  }
+  header span {
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    font-size: 1.05rem;
+  }
+  main {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 4rem;
+  }
+  h1 {
+    font-size: 2.6rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    margin-bottom: 0.6rem;
+  }
+  .lead {
+    color: var(--muted);
+    font-size: 1.15rem;
+    max-width: 640px;
+    margin-bottom: 2.5rem;
+  }
+  .updated {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 2.5rem;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.2rem;
+    margin-bottom: 3rem;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 1.6rem 1.4rem 1.4rem;
+  }
+  .card .label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .card .number {
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+  .card .note {
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  section {
+    margin-bottom: 3rem;
+  }
+  h2 {
+    font-size: 1.45rem;
+    font-weight: 650;
+    margin-bottom: 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--border);
+  }
+  p { margin-bottom: 0.9rem; }
+  ul {
+    margin: 0.6rem 0 1rem 1.3rem;
+  }
+  li { margin-bottom: 0.35rem; }
+  .bar-wrap {
+    margin: 1.5rem 0 2rem;
+  }
+  .bar-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.7rem;
+    font-size: 0.95rem;
+  }
+  .bar-label {
+    width: 180px;
+    flex-shrink: 0;
+    color: var(--muted);
+  }
+  .bar-track {
+    flex: 1;
+    height: 22px;
+    background: #eee;
+    position: relative;
+  }
+  .bar-fill {
+    height: 100%;
+    background: var(--blue);
+  }
+  .bar-value {
+    width: 100px;
+    text-align: right;
+    font-weight: 600;
+    padding-left: 0.8rem;
+  }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.5rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    max-width: 980px;
+    margin: 0 auto;
+  }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  @media (max-width: 600px) {
+    h1 { font-size: 2rem; }
+    .card .number { font-size: 2rem; }
+    .bar-label { width: 120px; font-size: 0.85rem; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="crest">F</div>
+  <span>Befolkningen og Forsvaret</span>
+</header>
+<main>
+  <h1>Hvor mange er med?</h1>
+  <p class="lead">En oversikt over ansatte, vernepliktige, styrkestrukturen og den juridiske plikten som binder deler av den norske befolkningen til Forsvaret.</p>
+  <p class="updated">Tall hovedsakelig fra 2025. Oppdatert desember 2026. Kilder: Forsvaret, FFI, SSB, Lovdata, NROF.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="label">Ansatte</div>
+      <div class="number">19 510</div>
+      <div class="note">Gjennom 2025. 73 % militære. Ekskl. vernepliktige i førstegangstjeneste.</div>
+    </div>
+    <div class="card">
+      <div class="label">Førstegangstjeneste</div>
+      <div class="number">~10 000</div>
+      <div class="note">Årlig. Om lag 15 % av hvert årskull. 28 % kvinner i 2025.</div>
+    </div>
+    <div class="card">
+      <div class="label">Styrkestruktur</div>
+      <div class="number">~70 000</div>
+      <div class="note">Ved full mobilisering. Inkl. ansatte, vernepliktige og reservister i alle avdelinger.</div>
+    </div>
+    <div class="card">
+      <div class="label">Befolkning</div>
+      <div class="number">5,63 mill.</div>
+      <div class="note">1. januar 2026 (SSB).</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Ansatte i Forsvaret</h2>
+    <p>I 2025 hadde Forsvaret 19 510 ansatte gjennom året. Av disse var 73 % militært ansatte og 22 % kvinner. Tallene omfatter ikke soldater i førstegangstjeneste, lærlinger eller studenter.</p>
+    <p>Ved utgangen av 2025 var det i overkant av 16 950 faste ansatte (FFI). Økningen fra året før var 780 personer.</p>
+    <p>Langtidsplanen (2025–2036) legger opp til ytterligere 4 600 faste ansatte.</p>
+  </section>
+
+  <section>
+    <h2>Vernepliktige og førstegangstjeneste</h2>
+    <p>Norge har allmenn verneplikt for kvinner og menn. Plikten gjelder fra det året man fyller 19 til utgangen av det året man fyller 44 (i fredstid).</p>
+    <p>I praksis er tjenesten selektiv. Av et årskull på rundt 60 000 personer møter om lag 21 000 til sesjon. Omkring 9 000–11 000 gjennomfører førstegangstjeneste hvert år. I 2025 var 28 % av dem kvinner.</p>
+    <p>Samlet tjenesteplikt er inntil 19 måneder. Førstegangstjenesten varer normalt 12 måneder (noen 15–16). Resten kan være repetisjon eller tjeneste i styrkestrukturen.</p>
+    <p>Planen er å øke antallet vernepliktige med 4 600 fram mot 2036.</p>
+  </section>
+
+  <section>
+    <h2>Styrkestrukturen og reservistene</h2>
+    <p>Styrkestrukturen er Forsvarets organisasjon ved full mobilisering. Den består i dag av rundt 70 000 stillinger og omfatter ansatte, vernepliktige i tjeneste og reservister disponert i alle avdelinger – Hæren, Sjøforsvaret, Luftforsvaret, Heimevernet og spesialstyrkene.</p>
+    <p>Heimevernet utgjør den største enkeltkomponenten med om lag 40 500 reservister, og skal økes til 45 000. I tillegg kommer reservister i andre avdelinger, blant annet den nye Brigade Sør som skal bygges opp med rundt 5 000–6 000 reservister.</p>
+    <p>Totalt er det anslått om lag 170 000 reservister i Norge, hvorav rundt 50 000 er styrkedisponert i styrkestrukturen. Resten er udisponerte og kan kalles inn ved behov, men trenes ikke i fredstid.</p>
+    <p>Langtidsplanen legger opp til 13 700 flere reservister fram mot 2036 for å øke volum og utholdenhet.</p>
+  </section>
+
+  <section>
+    <h2>Hvem er juridisk forpliktet?</h2>
+    <p>Etter forsvarsloven har norske statsborgere som er skikket til tjeneste verneplikt fra det året de fyller 19 år til utgangen av det året de fyller 44 år. For kvinner gjelder dette fullt ut for dem født i 1997 og senere.</p>
+    <p>Det betyr at et stort antall nordmenn formelt har plikt til å møte hvis Forsvaret kaller dem inn – men bare et mindretall blir faktisk kalt i fredstid. Seleksjonen skjer gjennom egenerklæring og sesjon.</p>
+    <p>De som er tildelt en plass i styrkestrukturen har konkret plikt til å møte til øvelse og ved behov. I krig kan aldersgrensene utvides.</p>
+  </section>
+
+  <div class="bar-wrap">
+    <h2>Skala – fra ansatte til pliktige</h2>
+    <div class="bar-row">
+      <div class="bar-label">Ansatte</div>
+      <div class="bar-track"><div class="bar-fill" style="width: 3.5%"></div></div>
+      <div class="bar-value">19 500</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">Årlig vernepliktige</div>
+      <div class="bar-track"><div class="bar-fill" style="width: 1.8%"></div></div>
+      <div class="bar-value">~10 000</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">Styrkestruktur</div>
+      <div class="bar-track"><div class="bar-fill" style="width: 12.5%"></div></div>
+      <div class="bar-value">~70 000</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">Befolkning 19–44 år*</div>
+      <div class="bar-track"><div class="bar-fill" style="width: 100%"></div></div>
+      <div class="bar-value">~1,8 mill.</div>
+    </div>
+    <p style="font-size:0.85rem; color:var(--muted); margin-top:0.5rem;">*Grovt anslag basert på aldersfordeling. Kun en liten andel er skikket og blir kalt.</p>
+  </div>
+
+  <section>
+    <h2>Kilder</h2>
+    <ul>
+      <li><a href="https://www.forsvaret.no/om-forsvaret/forsvaret-i-tall" target="_blank">Forsvaret i tall</a> (oppdatert april 2026)</li>
+      <li>FFI: Personellstatistikk for Forsvaret 2018–2025</li>
+      <li><a href="https://www.ssb.no/befolkning" target="_blank">Statistisk sentralbyrå</a> – folketall</li>
+      <li>Forsvarsloven (Lovdata)</li>
+      <li>Langtidsplan for forsvarssektoren 2025–2036</li>
+      <li>NROF: om styrkestruktur og reservister</li>
+    </ul>
+  </section>
+</main>
+<footer>
+  Denne siden er en uavhengig sammenstilling av offisielle tall. Den er ikke utgitt av Forsvaret.<br>
+  Sist oppdatert desember 2026.
+</footer>
+</body>
+</html>
