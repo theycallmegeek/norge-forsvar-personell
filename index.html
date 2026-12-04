@@ -1,1 +1,216 @@
-PLACEHOLDER_WILL_REPLACE
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Befolkningen og Forsvaret</title>
+<style>
+  :root {
+    --dark: #191b21;
+    --text: #191b21;
+    --muted: #5a5d66;
+    --bg: #ffffff;
+    --surface: #f7f7f6;
+    --accent: #c8102e;
+    --blue: #1a365d;
+    --border: #e4e4e2;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Cera Pro", "Segoe UI", system-ui, -apple-system, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.55;
+    font-size: 17px;
+  }
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 1.2rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .crest {
+    width: 36px;
+    height: 36px;
+    background: var(--accent);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+  }
+  header span {
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    font-size: 1.05rem;
+  }
+  main {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 4rem;
+  }
+  h1 {
+    font-size: 2.6rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    margin-bottom: 0.6rem;
+  }
+  .lead {
+    color: var(--muted);
+    font-size: 1.15rem;
+    max-width: 640px;
+    margin-bottom: 2.5rem;
+  }
+  .updated {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 2.5rem;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.2rem;
+    margin-bottom: 3rem;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 1.6rem 1.4rem 1.4rem;
+  }
+  .card .label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .card .number {
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+  .card .note {
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  section {
+    margin-bottom: 3rem;
+  }
+  h2 {
+    font-size: 1.45rem;
+    font-weight: 650;
+    margin-bottom: 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--border);
+  }
+  p { margin-bottom: 0.9rem; }
+  ul {
+    margin: 0.6rem 0 1rem 1.3rem;
+  }
+  li { margin-bottom: 0.35rem; }
+  .bar-wrap {
+    margin: 1.5rem 0 2rem;
+  }
+  .bar-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.7rem;
+    font-size: 0.95rem;
+  }
+  .bar-label {
+    width: 180px;
+    flex-shrink: 0;
+    color: var(--muted);
+  }
+  .bar-track {
+    flex: 1;
+    height: 22px;
+    background: #eee;
+    position: relative;
+  }
+  .bar-fill {
+    height: 100%;
+    background: var(--blue);
+  }
+  .bar-value {
+    width: 100px;
+    text-align: right;
+    font-weight: 600;
+    padding-left: 0.8rem;
+  }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.5rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    max-width: 980px;
+    margin: 0 auto;
+  }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  figure img { border: 1px solid var(--border); }
+  @media (max-width: 600px) {
+    h1 { font-size: 2rem; }
+    .card .number { font-size: 2rem; }
+    .bar-label { width: 120px; font-size: 0.85rem; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="crest">F</div>
+  <span>Befolkningen og Forsvaret</span>
+</header>
+<main>
+  <h1>1,94 millioner kan kalles.<br>70 000 er i strukturen.</h1>
+  <p class="lead">Loven åpner for nesten to millioner. Totalforsvaret gjør det plausible antallet mindre. Her er tallene.</p>
+  <p class="updated">Tall hovedsakelig fra 2025. Oppdatert desember 2026. Kilder: Forsvaret, FFI, SSB, Lovdata, NROF.</p>
+
+  <figure style="margin: 0 0 2rem; max-width: 420px; opacity: 0.85;">
+    <img src="data:image/jpeg;base64,PLACEHOLDER_IMAGE" alt="Norske soldater" style="width:100%; height:auto; display:block; border-radius: 2px; filter: saturate(0.7) contrast(0.95);">
+    <figcaption style="font-size:0.75rem; color:var(--muted); margin-top:0.3rem;">Illustrasjon</figcaption>
+  </figure>
+
+  <div class="grid">
+    <div class="card">
+      <div class="label">Ansatte</div>
+      <div class="number">19 510</div>
+      <div class="note">Gjennom 2025. 73 % militære. Ekskl. vernepliktige i førstegangstjeneste.</div>
+    </div>
+    <div class="card">
+      <div class="label">Førstegangstjeneste</div>
+      <div class="number">~10 000</div>
+      <div class="note">Årlig. Om lag 15 % av hvert årskull. 28 % kvinner i 2025.</div>
+    </div>
+    <div class="card">
+      <div class="label">Styrkestruktur</div>
+      <div class="number">~70 000</div>
+      <div class="note">Ved full mobilisering. Inkl. ansatte, vernepliktige og reservister i alle avdelinger.</div>
+    </div>
+    <div class="card">
+      <div class="label">Befolkning 19–44 år</div>
+      <div class="number">~1,94 mill.</div>
+      <div class="note">Juridisk vernepliktig aldersgruppe. 16–44 er 2,14 mill. (SSB 2026).</div>
+    </div>
+    <div class="card" style="background: #f0f4f8; border-color: #1a365d;">
+      <div class="label">Estimert plausibelt rekrutteringsgrunnlag</div>
+      <div class="number">~600–1 000 000</div>
+      <div class="note">Av 19–44-gruppen som kan trekkes til styrkestrukturen uten å svekke kritiske sivile funksjoner. Grovt anslag basert på SSB-sysselsetting – se under.</div>
+    </div>
+    <div class="card">
+      <div class="label">Personell i totalforsvaret</div>
+      <div class="number">~100–150 000</div>
+      <div class="note">Styrkestruktur + Sivilforsvaret + politi og andre dedikerte beredskapsroller. Grovt anslag – se under.</div>
+    </div>
+  </div>
+
+  <!-- rest of content omitted for brevity in this example; full content will be pushed -->
+</main>
+</body>
+</html>
